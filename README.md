@@ -1,5 +1,12 @@
 # FastHome-Releases
-Official FastHome Downloads and Automatic Updates.
+Official FastHome downloads, optional update discovery, and support.
+
+## Latest Stable — V0.4.1
+
+- [Download Windows x64 Portable ZIP](https://github.com/Fast-D-Familiar/FastHome-Releases/releases/download/v0.4.1/FastHome-v0.4.1-Windows-x64-Portable.zip)
+- [Official release, notes and verification files](https://github.com/Fast-D-Familiar/FastHome-Releases/releases/tag/v0.4.1)
+
+First public release. Extract to a private folder and launch FastHome.exe. Updates are optional: this initial version downloads a verified ZIP and stages App packages; manual backup/migration is required before activation. Preserve the existing Data directory under the same Windows account. See the included SUPPORT.md for details. Do not overwrite user data or activate an incompatible update.
 
 ## Support
 
